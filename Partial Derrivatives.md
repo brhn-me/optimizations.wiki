@@ -4,23 +4,23 @@ In calculus, **partial derivatives** are essential when dealing with functions o
 
 ## 1. Understanding Partial Derivatives
 
-For a function \( f(x_1, x_2, \ldots, x_n) \) of multiple variables, a **partial derivative** represents the rate of change of \( f \) with respect to one of those variables, holding the others constant. Partial derivatives are crucial in optimization and for analyzing how variables influence each other in multivariable functions.
+For a function $f(x_1, x_2, \ldots, x_n)$ of multiple variables, a **partial derivative** represents the rate of change of $f$ with respect to one of those variables, holding the others constant. Partial derivatives are crucial in optimization and for analyzing how variables influence each other in multivariable functions.
 
 ### Notation
 
-For a function \( f(x, y) \), the partial derivatives with respect to \( x \) and \( y \) are written as:
-\[
+For a function $f(x, y)$, the partial derivatives with respect to $x$ and $y$ are written as:
+$$
 \frac{\partial f}{\partial x} \quad \text{and} \quad \frac{\partial f}{\partial y}
-\]
-The symbol \( \partial \) is used to indicate a partial derivative, differentiating it from the total derivative symbol \( d \).
+$$
+The symbol $\partial$ is used to indicate a partial derivative, differentiating it from the total derivative symbol $d$.
 
 ### Mathematical Definition
 
-If we have a function \( f(x, y) \), then:
-\[
+If we have a function $f(x, y)$, then:
+$$
 \frac{\partial f}{\partial x} = \lim_{h \to 0} \frac{f(x + h, y) - f(x, y)}{h}
-\]
-This represents the change in \( f \) as \( x \) changes by a small amount \( h \), with \( y \) held constant.
+$$
+This represents the change in $f$ as $x$ changes by a small amount $h$, with $y$ held constant.
 
 ## 2. Examples of Partial Derivatives
 
@@ -29,43 +29,43 @@ Let’s explore some practical examples of calculating partial derivatives.
 ### Example 1: Basic Partial Derivatives
 
 Consider the function:
-\[
+$$
 f(x, y) = x^2 + 3xy + y^2
-\]
+$$
 
 To find the partial derivatives:
-1. **Partial Derivative with respect to \( x \)** (holding \( y \) constant):
-   \[
+1. **Partial Derivative with respect to $x$** (holding $y$ constant):
+   $$
    \frac{\partial f}{\partial x} = 2x + 3y
-   \]
-2. **Partial Derivative with respect to \( y \)** (holding \( x \) constant):
-   \[
+   $$
+2. **Partial Derivative with respect to $y$** (holding $x$ constant):
+   $$
    \frac{\partial f}{\partial y} = 3x + 2y
-   \]
+   $$
 
-These partial derivatives describe how \( f \) changes as \( x \) or \( y \) changes independently of each other.
+These partial derivatives describe how $f$ changes as $x$ or $y$ changes independently of each other.
 
 ### Example 2: Partial Derivatives in a Multivariable Function
 
 Let’s calculate the partial derivatives for a more complex function:
-\[
+$$
 f(x, y, z) = x^2 y + yz + z^3
-\]
+$$
 
-1. **Partial Derivative with respect to \( x \)**:
-   \[
+1. **Partial Derivative with respect to $x$**:
+   $$
    \frac{\partial f}{\partial x} = 2xy
-   \]
-2. **Partial Derivative with respect to \( y \)**:
-   \[
+   $$
+2. **Partial Derivative with respect to $y$**:
+   $$
    \frac{\partial f}{\partial y} = x^2 + z
-   \]
-3. **Partial Derivative with respect to \( z \)**:
-   \[
+   $$
+3. **Partial Derivative with respect to $z$**:
+   $$
    \frac{\partial f}{\partial z} = y + 3z^2
-   \]
+   $$
 
-Each partial derivative provides information on how \( f \) changes with respect to each individual variable, assuming the others remain fixed.
+Each partial derivative provides information on how $f$ changes with respect to each individual variable, assuming the others remain fixed.
 
 ## 3. Practical Applications of Partial Derivatives
 
